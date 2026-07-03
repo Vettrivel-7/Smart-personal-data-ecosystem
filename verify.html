@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Verify Documents</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="mainHeader">
+    <h1>Verification Page</h1>
+</header>
+
+<nav class="navBar">
+    <a href="index.html">Home</a>
+    <a href="login.html">Login</a>
+    <a href="upload.html">Upload</a>
+</nav>
+
+
+<section class="card">
+    <h2>Verification Progress</h2>
+
+    <progress value="70" max="100"></progress>
+
+
+    <table border="1" cellpadding="5">
+        <tr>
+            <th>Field</th>
+            <th>Status</th>
+        </tr>
+        <tr>
+            <td>Name</td>
+            <td>Matched</td>
+        </tr>
+        <tr>
+            <td>Expiry Date</td>
+            <td>Expired</td>
+        </tr>
+    </table>
+</section>
+<button onclick="verifyStatus()">Verify Document</button>
+<button onclick="showScanDate()">Show Scan Date</button>
+<p id="scanDate"></p>
+</body>
+</html>
